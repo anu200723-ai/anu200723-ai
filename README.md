@@ -8,3 +8,4 @@ Python, Java, SQL, MySQL, MongoDB
 ## My Projects 
 - Students Marks Predictor
 - College Chatbot
+- Phishing Email Detection
